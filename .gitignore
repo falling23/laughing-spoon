@@ -1,0 +1,6 @@
+node_modules
+package-lock.json
+auth.txt
+tok.txt
+blacklist.json
+config.json
