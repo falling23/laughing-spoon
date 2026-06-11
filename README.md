@@ -1,4 +1,4 @@
-# laughing-spoon
+# goatwayowot
 owot goatway thing that i dont wanna host anymore
 
 I think this is violating Discord TOS? But I'm not 100% sure. My IP address has gotten rate limited a few times from this. And also privacy concerns and stuff. Run at your own risk I guess.
